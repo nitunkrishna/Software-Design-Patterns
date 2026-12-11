@@ -124,7 +124,7 @@ Both adapters provide the same `getWeather()` method to the application, even th
 
 ## 4. Program Structure
 
-This project can be implemented in a single Java file.
+This program can be implemented in a single Java file.
 
 ```text
 AdapterPattern/
@@ -364,7 +364,7 @@ This is one of the main benefits of the Adapter Pattern.
 
 The Adapter Design Pattern allows incompatible classes to work together through a common interface.
 
-In this project:
+In this program:
 
 - `WeatherService` is the Target Interface.
 - `OpenWeather` and `AccuWeather` are the existing Adaptee classes.

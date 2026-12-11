@@ -56,7 +56,7 @@ Strategy Pattern solves this problem by:
 
 ## 2. Program Overview
 
-This project implements a simple Payment Processing System using Java.
+This program implements a simple Payment Processing System using Java.
 
 The program allows users to:
 
@@ -92,7 +92,7 @@ The program contains the following components:
 
 ## 4. UML Class Diagram
 
-The following diagram represents the structure and relationships between the classes used in this project.
+The following diagram represents the structure and relationships between the classes used in this program.
 
 ```mermaid
 classDiagram
@@ -363,7 +363,7 @@ Enter Correct Method
 
 ---
 
-## 8. Key Concepts Used in This Project
+## 8. Key Concepts Used in This program
 
 | Concept | Explanation |
 |---|---|
@@ -408,6 +408,6 @@ The internal payment processing logic does not need to change.
 
 ## 10. Conclusion
 
-This project demonstrates how the **Strategy Design Pattern** can be used to implement a flexible payment processing system in Java.
+This program demonstrates how the **Strategy Design Pattern** can be used to implement a flexible payment processing system in Java.
 
 By defining a common interface and implementing different payment strategies, the program allows users to select and execute different payment methods without changing the internal logic of the `PaymentProcessor` class.

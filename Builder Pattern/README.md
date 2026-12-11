@@ -6,7 +6,7 @@ The **Builder Design Pattern** is a Creational Design Pattern used to construct 
 
 It separates the construction of an object from its representation. This allows us to create different configurations of an object using the same construction process.
 
-In this project, we implement the Builder Design Pattern using Java to simulate a car manufacturing system.
+In this program, we implement the Builder Design Pattern using Java to simulate a car manufacturing system.
 
 A user can customize a car by providing:
 - Car Model
@@ -35,7 +35,7 @@ To solve this problem, we use the **Builder Design Pattern**.
 
 The Builder Pattern works by dividing the object creation process into several steps.
 
-In this project, there are two main classes:
+In this program, there are two main classes:
 
 **1. Car (Product Class)**
 
@@ -233,7 +233,7 @@ Sunroof: false
 
 ## 12. Conclusion
 
-In this project, we successfully implemented the Builder Design Pattern using Java.
+In this program, we successfully implemented the Builder Design Pattern using Java.
 
 We created a Car object step by step using the CarBuilder class. The program accepts user input and constructs a customized car based on the selected features.
 

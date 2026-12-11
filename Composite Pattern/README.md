@@ -14,11 +14,11 @@ Consider a computer file system:
 - A Folder can also contain other Folders.
 - Those nested Folders can contain more Files and Folders.
 
-Similarly, in this project, a Software Development Workflow contains multiple tasks and groups of tasks.
+Similarly, in this program, a Software Development Workflow contains multiple tasks and groups of tasks.
 
 ---
 
-## 2. Objective of This Project
+## 2. Objective of This program
 
 The objective is to implement a simple Workflow Management System using the Composite Design Pattern.
 
@@ -28,7 +28,7 @@ The workflow contains:
 
 1. Planning
    - Requirement Analysis
-   - Project Design
+   - program Design
 2. Development
    - Backend Development
    - Frontend Development
@@ -47,7 +47,7 @@ The Composite Pattern has three main components:
 
 A common interface that defines the operations for both individual objects and groups of objects.
 
-In this project:
+In this program:
 
 `Task` is the Component interface.
 
@@ -55,13 +55,13 @@ In this project:
 
 A Leaf represents an individual object that does not contain other objects.
 
-In this project:
+In this program:
 
 `SimpleTask` is the Leaf class.
 
 Examples:
 - Requirement Analysis
-- Project Design
+- program Design
 - Backend Development
 - Testing
 
@@ -69,7 +69,7 @@ Examples:
 
 A Composite represents a group of objects. It can contain both Leaf objects and other Composite objects.
 
-In this project:
+In this program:
 
 `TaskGroup` is the Composite class.
 
@@ -123,7 +123,7 @@ The following diagram represents the actual structure created in the program.
           |           |           
        +--+--+     +--+--+        
        |     |     |     |        
-   Requirement Project Backend Frontend
+   Requirement program Backend Frontend
     Analysis  Design  Dev.    Dev.
                       
                       |
@@ -136,7 +136,7 @@ It contains two Composite objects (`Planning` and `Development`) and two individ
 
 ---
 
-## 5. Project Structure
+## 5. program Structure
 
 ```text
 CompositePattern/
@@ -302,7 +302,7 @@ Its name is `Software Development`.
 TaskGroup plan=new TaskGroup("Planning");
 
 plan.add(new SimpleTask("Requirement Analysis"));
-plan.add(new SimpleTask("Project Design"));
+plan.add(new SimpleTask("program Design"));
 ```
 
 Creates a Planning group and adds two individual tasks.
@@ -371,7 +371,7 @@ MAIN METHOD
     |       |       |
     |       |       |-- Print: Planning
     |       |       |-- Requirement Analysis
-    |       |       |-- Project Design
+    |       |       |-- program Design
     |
     |-- Main Loop (i = 1)
     |       |
@@ -413,7 +413,7 @@ Software Development
 
 Planning
 Executing: Requirement Analysis
-Executing: Project Design
+Executing: program Design
 
 Development
 Executing: Backend Development
@@ -445,7 +445,7 @@ Those features can be added to build a more advanced workflow management system.
 
 ## 11. Conclusion
 
-In this project, the Composite Design Pattern is implemented to represent a Software Development Workflow as a tree-like structure.
+In this program, the Composite Design Pattern is implemented to represent a Software Development Workflow as a tree-like structure.
 
 The `Task` interface acts as the Component, `SimpleTask` acts as the Leaf, and `TaskGroup` acts as the Composite.
 

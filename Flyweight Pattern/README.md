@@ -32,7 +32,7 @@ The Flyweight Pattern separates object data into two categories:
 
 Intrinsic State refers to the common information shared among multiple objects.
 
-In this project:
+In this program:
 - Room Type
 - Room Price
 
@@ -40,7 +40,7 @@ In this project:
 
 Extrinsic State refers to the information that is unique to each object and is provided from outside the shared Flyweight object.
 
-In this project:
+In this program:
 - Room Number
 - Availability Status
 
@@ -113,7 +113,7 @@ Here, `r1` and `r2` reference the same Standard RoomType object, while `r3` refe
 
 ## 4. Class Responsibilities
 
-This project contains three classes.
+This program contains three classes.
 
 | Class | Responsibility |
 |---|---|
