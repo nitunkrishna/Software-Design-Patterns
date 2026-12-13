@@ -15,8 +15,8 @@ class Car
     String model;
     String engine;
     boolean sunroof;
-    
-    Car(CarBuilder builder)
+
+    Car(ConcreteCarBuilder builder)
     {
         this.model=builder.model;
         this.engine=builder.engine;
@@ -32,33 +32,53 @@ class Car
     }
 }
 
-class CarBuilder
+interface CarBuilder
+{
+    CarBuilder setModel(String model);
+    CarBuilder setEngine(String engine);
+    CarBuilder setSunroof(boolean sunroof);
+    Car build();
+}
+
+class ConcreteCarBuilder implements CarBuilder
 {
     String model;
     String engine;
     boolean sunroof;
-    
-    CarBuilder setModel(String model)
+
+    public CarBuilder setModel(String model)
     {
         this.model=model;
         return this;
     }
 
-    CarBuilder setEngine(String engine)
+    public CarBuilder setEngine(String engine)
     {
         this.engine=engine;
         return this;
     }
 
-    CarBuilder setSunroof(boolean sunroof)
+    public CarBuilder setSunroof(boolean sunroof)
     {
         this.sunroof=sunroof;
         return this;
     }
 
-    Car build()
+    public Car build()
     {
         return new Car(this);
+    }
+}
+
+class CarDirector
+{
+    Car constructCar(CarBuilder builder, String model, String engine, boolean sunroof)
+    {
+        return builder
+            .setModel(model)
+            .setEngine(engine)
+            .setSunroof(sunroof)
+            .build();
     }
 }
 
@@ -67,23 +87,24 @@ public class BuilderPattern
     public static void main(String[] args)
     {
         Scanner sc=new Scanner(System.in);
-        
+
         System.out.print("Enter Car Model: ");
         String model=sc.nextLine();
 
         System.out.print("Enter Engine Type: ");
         String engine=sc.nextLine();
 
-        System.out.println("Do you want Sunroof?:\n1. Yes\n2. No ");
+        System.out.println("Do you want Sunroof?:\n1. Yes\n2. No");
         System.out.print("Enter your choice: ");
         int choice=sc.nextInt();
+
         boolean sunroof=(choice==1);
 
-        Car c1=new CarBuilder()
-            .setModel(model)
-            .setEngine(engine)
-            .setSunroof(sunroof)
-            .build();
+        CarBuilder builder=new ConcreteCarBuilder();
+
+        CarDirector director=new CarDirector();
+
+        Car c1=director.constructCar(builder, model, engine, sunroof);
 
         c1.display();
         sc.close();
